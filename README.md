@@ -83,6 +83,16 @@ Welcome to an extensive collection of **free design resources** to supercharge y
 
 ---
 
+## 🎨 Online Design Tools
+| Website | Description |
+|---|---|
+| [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Free browser-local two-photo composition exported as a branded PNG; AI videos are a separate paid feature. |
+
+[Back to Top](#table-of-contents)
+
+---
+
+
 ## 🤖 AI Graphic Design Tools
 | Website | Description |
 |---|---|
